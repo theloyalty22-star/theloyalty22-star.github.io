@@ -45,7 +45,7 @@ body.editing #editBtn{background:var(--sun);color:var(--blue)}
 </style>
 <script>window.SOLO='g1';</script>
 <header class="top"><div class="wrap">
- <a class="brand" href="#home"><i>ض</i><span><b>أحب لغتي بذكاء رقمي</b><small>أ. إيمان الهاشمية</small></span></a>
+ <a class="brand" href="#home"><i>ض</i><span><b>أحب لغتي بذكاء رقمي</b><small>مدرسة الكفاءة للتعليم الأساسي</small></span></a>
  <nav id="nav"></nav>
  <button id="showBtn" type="button" onclick="location.hash='show'">▶ العرض</button>
  <button id="editBtn" type="button" hidden>✎ وضع التحرير</button>
@@ -81,7 +81,7 @@ body.solo #showBtn,body.solo .door-links,body.solo .evsec,body.solo .feed{displa
    <p class="tag" data-e="about.lead"></p>
    <div class="stats" id="stats"></div>
    <p style="margin-top:18px"><a class="btn alt" href="#show">▶ ابدئي العرض التقديمي</a></p>
-   <p class="who" data-e="home.who">إعداد وتنفيذ: أ. إيمان الهاشمية · معلمة تقنية المعلومات · مدرسة الكفاءة للتعليم الأساسي · محافظة شمال الباطنة · سلطنة عُمان</p>
+   <p class="who" data-e="home.who">إعداد وتنفيذ: معلمة تقنية المعلومات · مدرسة الكفاءة للتعليم الأساسي · محافظة شمال الباطنة · سلطنة عُمان</p>
   </div>
   <div class="film"><video controls playsinline preload="metadata" poster="media/intro-poster.jpg" src="media/intro.mp4"></video></div>
  </div></div><div class="frieze"></div>
@@ -485,7 +485,7 @@ body.showing .top,body.showing footer,body.showing .editbar{display:none!importa
 <section class="page" id="p-show"><button class="shx" type="button" id="shx">✕ خروج</button><div class="deck" id="deck"></div><div class="shbar"><button type="button" id="shPrev">→ السابق</button><span id="shPos"></span><button type="button" class="go" id="shNext">التالي ←</button><button type="button" id="shFs">⛶ ملء الشاشة</button></div></section>
 </main>
 <footer><div class="wrap">
- <div><b data-e="foot.a">مبادرة أحب لغتي بذكاء رقمي</b><br><span data-e="foot.b">إعداد: أ. إيمان الهاشمية · مدرسة الكفاءة للتعليم الأساسي · وزارة التعليم · سلطنة عُمان</span></div>
+ <div><b data-e="foot.a">مبادرة أحب لغتي بذكاء رقمي</b><br><span data-e="foot.b">مدرسة الكفاءة للتعليم الأساسي · وزارة التعليم · سلطنة عُمان</span></div>
  <div data-e="foot.c">ملتقى البحوث والدراسات</div>
 </div></footer>
 
@@ -575,7 +575,7 @@ function lessonPage(n){const L=C.g2.lessons,x=L[n-1];if(!x)return semPage(2,1);c
 function about(){const A=C.about;const list=(k,arr)=>`<ol>${arr.map((t,i)=>E('about.'+k+'.'+i,null,'li')).join('')}</ol>`;
  $('#aboutBody').innerHTML=banner('<a href="#home">الرئيسية</a> ‹ عن المبادرة',E('about.h','توصيف المبادرة'),`<p>${E('about.lead')}</p>`,0,0,'media/about.jpg')+`<div class="band"><div class="wrap">
  <div class="tip" style="font-size:18px">${E('about.intro')}</div>
- <div class="grid g2"><div class="card"><span class="pill">الفئة المستهدفة</span><h3>${E('about.target','طلبة الحلقة الأولى: بدأت بالصف الأول (2025/2026) وانتقلت معهم إلى الصف الثاني (2026/2027).')}</h3></div><div class="card"><span class="pill">المعلمة المنفذة</span><h3>${E('about.teacher','أ. إيمان موسى الهاشمية، معلمة تقنية المعلومات، مدرسة الكفاءة للتعليم الأساسي.')}</h3></div></div>
+ <div class="grid g2"><div class="card"><span class="pill">الفئة المستهدفة</span><h3>${E('about.target','طلبة الحلقة الأولى: بدأت بالصف الأول (2025/2026) وانتقلت معهم إلى الصف الثاني (2026/2027).')}</h3></div><div class="card"><span class="pill">المعلمة المنفذة</span><h3>${E('about.teacher','معلمة تقنية المعلومات، مدرسة الكفاءة للتعليم الأساسي.')}</h3></div></div>
  <div class="grid g3"><div class="card"><h3>الأهداف</h3>${list('goals',A.goals)}</div><div class="card"><h3>آلية التنفيذ</h3>${list('method',A.method)}</div><div class="card"><h3>النتائج المتوقعة</h3>${list('results',A.results)}</div></div>
  <div class="card" style="margin-top:16px;background:var(--blue);color:#fff;border:0"><span class="pill" style="background:var(--sun);color:#2a2000">رؤية مستقبلية</span><p style="font-size:17px">${E('about.future')}</p></div>
  ${feed('about')}</div></div>`;}
@@ -593,7 +593,7 @@ function evidence(){const lk=k=>{const x=C.g1.links.find(y=>y.k===k);const j=C.g
 
 function show(){const A=C.about,L=C.g2.lessons,T=C.g1.phase2.texts;const li=(k,a)=>a.map((t,i)=>E(k+'.'+i,null,'li')).join('');
  const S=[];
- S.push(`<section class="sl cover" style="background-image:url(media/hero.jpg)"><div class="tx"><span class="k">سلطنة عُمان · مدرسة الكفاءة للتعليم الأساسي</span><h2>مبادرة<br><em>${E('home.title','أحب لغتي بذكاء رقمي')}</em></h2><p>${E('about.lead')}</p><p style="margin-top:14px;font-weight:700">${E('show.by','إعداد وتنفيذ: أ. إيمان الهاشمية · معلمة تقنية المعلومات')}</p></div></section>`);
+ S.push(`<section class="sl cover" style="background-image:url(media/hero.jpg)"><div class="tx"><span class="k">سلطنة عُمان · مدرسة الكفاءة للتعليم الأساسي</span><h2>مبادرة<br><em>${E('home.title','أحب لغتي بذكاء رقمي')}</em></h2><p>${E('about.lead')}</p><p style="margin-top:14px;font-weight:700">${E('show.by','إعداد وتنفيذ: معلمة تقنية المعلومات · مدرسة الكفاءة للتعليم الأساسي')}</p></div></section>`);
  S.push(`<section class="sl"><div><span class="k">الفكرة</span><h2>${E('show.idea','لماذا هذه المبادرة؟')}</h2><p>${E('about.intro')}</p><p style="margin-top:10px">${E('about.target','طلبة الحلقة الأولى: بدأت بالصف الأول (2025/2026) وانتقلت معهم إلى الصف الثاني (2026/2027).')}</p></div><img class="pic" src="media/about.jpg" alt=""></section>`);
  S.push(`<section class="sl"><div><span class="k">الأهداف</span><h2>${E('show.goals','ماذا نريد أن نحقق؟')}</h2><ol>${li('about.goals',A.goals)}</ol></div><img class="pic" src="media/book-g2s1.jpg" alt=""></section>`);
  S.push(`<section class="sl"><div><span class="k">آلية التنفيذ</span><h2>${E('show.method','كيف نفّذنا؟')}</h2><ol>${li('about.method',A.method)}</ol></div><img class="pic" src="media/book-g1s1.jpg" alt=""></section>`);
@@ -605,7 +605,7 @@ function show(){const A=C.about,L=C.g2.lessons,T=C.g1.phase2.texts;const li=(k,a
  S.push(`<section class="sl"><div><span class="k">الشريك التربوي</span><h2>${E('ev.v1','رسائل أولياء الأمور')}</h2><p>${E('ev.v1d','«الطفل يتعلم بشكل مسلٍّ، وفي الوقت نفسه ينمّي مهارة القراءة ويشغّل عقله في حل الأسئلة».')}</p></div><video controls playsinline preload="none" poster="media/partner.jpg" src="media/partner.mp4"></video></section>`);
  S.push(`<section class="sl"><div><span class="k">النتائج والأثر</span><h2>${E('show.res','ماذا تحقق؟')}</h2><ol>${li('about.results',A.results)}</ol></div><img class="pic" src="media/ev.jpg" alt=""></section>`);
  S.push(`<section class="sl"><div><span class="k">رؤية مستقبلية</span><h2>${E('show.fut','إلى أين نمضي؟')}</h2><p>${E('about.future')}</p><div class="two"><div class="box"><b>الصف الثالث</b><p style="font-size:inherit">${E('g3.s1.desc','تُضاف محتويات هذا الفصل مع العام الدراسي القادم.')}</p></div><div class="box"><b>الصف الرابع</b><p style="font-size:inherit">${E('g4.s1.desc','تُضاف محتويات هذا الفصل مع العام الدراسي القادم.')}</p></div></div></div><img class="pic" src="media/g4.jpg" alt=""></section>`);
- S.push(`<section class="sl cover" style="background-image:url(media/hero.jpg)"><div class="tx"><h2><em>${E('show.thanks','شكرًا لكم')}</em></h2><p>${E('show.thanks2','لأن لغتنا تستحق أن نحبها.. بذكاء.')}</p><p style="margin-top:12px;font-weight:700">${E('show.by','إعداد وتنفيذ: أ. إيمان الهاشمية · معلمة تقنية المعلومات')}</p></div></section>`);
+ S.push(`<section class="sl cover" style="background-image:url(media/hero.jpg)"><div class="tx"><h2><em>${E('show.thanks','شكرًا لكم')}</em></h2><p>${E('show.thanks2','لأن لغتنا تستحق أن نحبها.. بذكاء.')}</p><p style="margin-top:12px;font-weight:700">${E('show.by','إعداد وتنفيذ: معلمة تقنية المعلومات · مدرسة الكفاءة للتعليم الأساسي')}</p></div></section>`);
  const d=$('#deck');const keep=d.scrollLeft;d.innerHTML=S.join('');d.scrollLeft=keep;shPos();}
 const shIdx=()=>{const d=$('#deck');return Math.round(Math.abs(d.scrollLeft)/Math.max(1,d.clientWidth));};
 function shPos(){const d=$('#deck');$('#shPos').textContent=AR(shIdx()+1)+' / '+AR(d.children.length);}
@@ -697,7 +697,7 @@ async function drawCert(){const cv=document.getElementById('certCv');if(!cv)retu
  x.font='500 34px TS';x.fillStyle='#3a4466';x.fillText(CERT.g+' · كتاب «أحب لغتي»',W/2,745);
  x.fillText('مع خالص التمنيات بمزيد من التفوق والإبداع',W/2,805);
  const dt=new Date().toLocaleDateString('ar-OM',{year:'numeric',month:'long',day:'numeric'});
- x.font='700 30px TS';x.fillStyle='#1b2440';x.fillText('المعلمة: أ. إيمان الهاشمية',W-420,940);x.fillText('التاريخ: '+dt,420,940);
+ x.font='700 30px TS';x.fillStyle='#1b2440';x.fillText('مدرسة الكفاءة للتعليم الأساسي',W-420,940);x.fillText('التاريخ: '+dt,420,940);
  x.font='500 26px TS';x.fillStyle='#6b7390';x.fillText('مدرسة الكفاءة للتعليم الأساسي · سلطنة عُمان',W/2,1020);}
 function certOpen(ax,g,c){CERT={ax,g,c};const d=certDlg();document.getElementById('certMsg').textContent='';d.showModal();drawCert();setTimeout(()=>{try{document.getElementById('certName').focus();}catch(e){}},50);}
 function certNameOk(){const n=(document.getElementById('certName').value||'').trim();if(!n){const m=document.getElementById('certMsg');m.textContent='اكتب اسمك أولًا ✍️';document.getElementById('certName').focus();return '';}return n;}
