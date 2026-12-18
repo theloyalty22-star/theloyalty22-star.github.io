@@ -493,7 +493,7 @@ body.showing .top,body.showing footer,body.showing .editbar{display:none!importa
 {
 const $=s=>document.querySelector(s);
 const LVL3=[['🌱','مستوى مبتدئ','#2e9e4f'],['🌿','مستوى متوسط','#e8a20c'],['🌳','مستوى متقدم','#c0392b']];
-const SOLO=window.SOLO||null;if(SOLO)document.addEventListener('click',e=>{const h=e.target.closest&&e.target.closest('a[href="#home"]');if(!h)return;e.preventDefault();const U='https://sites.google.com/view/ahib-lughati-raqmi';try{window.top.location.href=U}catch(_){location.href=U}},true);if(SOLO)document.body.classList.add('solo');
+const SOLO=window.SOLO||null;if(SOLO)document.addEventListener('click',e=>{const h=e.target.closest&&e.target.closest('a[href="#home"]');if(!h)return;e.preventDefault();const U='https://sites.google.com/view/ahib-lughati';try{window.top.location.href=U}catch(_){location.href=U}},true);if(SOLO)document.body.classList.add('solo');
 const esc=t=>String(t??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const AR=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
 let saving=Promise.resolve(),C=null,OV={},ITEMS=[],db=null,assets=null,canEdit=false,editing=false,ltab='a';
